@@ -1,0 +1,132 @@
+.footer {
+  background-color: #0b0b0b; /* dark background */
+  padding: 30px 20px; /* slightly smaller top/bottom padding */
+  font-family: 'Arial', sans-serif;
+  /* border-top: 1px solid #caa24d; gold top border */
+}
+
+.footer-container {
+  max-width: 1000px; /* smaller overall container width */
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* equal height sections */
+  gap: 15px; /* smaller gap between boxes */
+  flex-wrap: wrap;
+}
+
+/* Each section smaller */
+.footer-section {
+  flex: 1; /* equal width */
+  min-width: 180px; /* smaller minimum width */
+  max-width: 300px; /* optional maximum width */
+  background-color: transparent;
+  border: 1px solid #caa24d; /* gold border */
+  padding: 10px 15px; /* smaller padding inside */
+  border-radius: 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertically center content */
+  gap: 6px; /* smaller gap inside section */
+}
+
+/* Headings */
+.footer-section h4 {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #caa24d;
+  font-size: 13px; /* smaller heading */
+}
+
+/* Contact & Location text */
+.footer-section.contact p,
+.footer-section.location p {
+  margin: 1px 0;
+  color: white;
+  font-size: 13px; /* smaller text */
+}
+
+/* Logo section */
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.footer-logo {
+  width: 50px; /* smaller logo */
+  height: auto;
+}
+
+.footer-logo-text {
+  font-weight: 700;
+  font-size: 16px; /* smaller text */
+  color: #caa24d;
+  letter-spacing: 1px;
+}
+
+.footer-logo-text .net {
+  color: #a9a9a9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-section {
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+  }
+}
+/* Existing footer styles ... (keep previous styles for .footer-container, .footer-section, logo, etc.) */
+
+/* Footer bottom line */
+.footer-bottom {
+  width: 100%;
+  background-color: #0b0b0b; /* same black background */
+  border-top: 1px solid #caa24d; 
+  text-align: left; /* left align the text */
+  padding: 10px 20px; /* left/right padding */
+  height:2px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 12px;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+/* Footer bottom line */
+.footer-bottom {
+  width: 100%;
+  background-color: #0b0b0b; /* same black background */
+  border-top: 1px solid #caa24d; 
+  display: flex;
+  justify-content: space-between; /* left-right alignment */
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: wrap; /* wrap on small screens */
+}
+
+.footer-bottom p,
+.footer-right a {
+  margin: 0;
+  font-size: 12px;
+  color: white;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.footer-right a:hover {
+  color: #caa24d; /* gold on hover */
+}
+

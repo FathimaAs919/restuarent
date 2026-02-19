@@ -1,0 +1,193 @@
+:root {
+  --gold: #caa24d;
+  --dark: #0b0b0b;
+  --light-gray: #bdbdbd;
+}
+
+/* SECTION */
+.appetizers-section {
+  width: 100%;
+  background-color: var(--dark);
+  padding: 60px 0; /* smaller top/bottom space */
+}
+
+/* GOLD CONTAINER BOX */
+.appetizers-section .container {
+  max-width: 1000px; /* slightly smaller than before */
+  margin: auto;
+  padding: 40px 40px; /* reduced padding inside container */
+  border: 1px solid var(--gold);
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* SECTION TITLE */
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  letter-spacing: 2px;
+  margin-bottom: 50px; /* less space below title */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: var(--gold);
+}
+
+.section-title .line {
+  width: 50px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* GRID */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px; /* space between left & right columns */
+}
+
+/* MENU COLUMN - using flex for spacing control */
+.menu-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* smaller gap between items */
+}
+
+/* MENU ITEM */
+.menu-item {
+  background: transparent;
+}
+
+/* TITLE ROW */
+.menu-title {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+/* ITEM NAME */
+.item-name {
+  white-space: nowrap;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* DOTTED LINE */
+.dots {
+  flex: 1;
+  border-bottom: 1px dotted #555;
+  margin: 0 8px; /* smaller horizontal gap */
+}
+
+/* PRICE */
+.price {
+  color: var(--gold);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* DESCRIPTION */
+.description {
+  font-size: 12px;
+  color: var(--light-gray);
+  margin-top: 4px; /* tighter spacing under title */
+  line-height: 1.5;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .appetizers-section .container {
+    padding: 30px 20px;
+  }
+}
+
+/* INNER SALADS CONTAINER - SMALLER */
+.salads-container {
+  margin: 30px auto 0 auto; /* top spacing from appetizers */
+  border: 1px solid var(--gold); /* gold border */
+  padding: 15px 20px; /* smaller padding inside */
+  border-radius: 6px; /* optional rounded corners */
+  background: transparent;
+  max-width: 320px; /* make it narrow */
+}
+
+/* SALADS SECTION */
+.salads-section {
+  text-align: center;
+  margin: 0;
+}
+
+.salads-title {
+  color: var(--gold);
+  font-size: 18px; /* slightly smaller */
+  letter-spacing: 1.5px;
+  margin-bottom: 4px;
+}
+
+.salads-sub {
+  color: var(--light-gray);
+  font-size: 10px;
+  margin-bottom: 12px; /* reduce space */
+}
+
+.salads-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* tighter spacing between items */
+  margin: 0 auto;
+  max-width: 280px; /* reduce width of items */
+}
+
+/* Make salad items look like menu items */
+.salad-item {
+  display: flex;
+  align-items: center;
+  font-size: 13px; /* smaller font */
+  color: white;
+}
+
+.salad-item .dots {
+  flex: 1;
+  border-bottom: 1px dotted #555;
+  margin: 0 6px; /* smaller gap */
+}
+
+.salad-item .price {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* DECORATIVE CORNER IMAGES */
+.decor {
+  position: absolute;
+  width: 70px; /* adjust as needed */
+  height: auto;
+  z-index: 2;
+}
+
+/* Top Left */
+.top-left {
+  top: -10px;
+  left: -10px;
+    width: 100px;
+}
+
+/* Top Right */
+.top-right {
+  top: -10px;
+  right: -10px;
+   width: 100px;
+}
+
+/* Bottom Left */
+.bottom-left {
+  bottom: -10px;
+  left: -10px;
+   width: 100px;
+}

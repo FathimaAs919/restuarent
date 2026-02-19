@@ -1,0 +1,102 @@
+/* AddMenu section with full-width background image */
+.addmenu-section {
+  position: relative;
+  width: 100vw;
+  min-height: 200px; /* adjust as needed */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-image: url('../assets/bg2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark overlay for contrast */
+.addmenu-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  z-index: 0;
+}
+
+/* Form on top of background */
+.addmenu-form {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: row; /* horizontal layout */
+  align-items: center;
+  gap: 15px;
+  padding: 20px 25px;
+  border: 1px solid #caa24d;
+  border-radius: 8px;
+  background-color: rgba(0,0,0,0.7);
+  color: white;
+  flex-wrap: wrap; /* wrap on smaller screens */
+}
+
+/* Form heading spans full row */
+.addmenu-form h3 {
+  width: 100%;
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 10px;
+  letter-spacing: 1.2px;
+}
+
+/* Inputs and select */
+.addmenu-form input,
+.addmenu-form select {
+  padding: 10px 12px;
+  border: 1px solid #caa24d;
+  border-radius: 5px;
+  background-color: transparent;
+  color: white;
+  font-size: 16px;
+  flex: 1 1 200px; /* grow, shrink, min-width */
+}
+
+.addmenu-form input::placeholder,
+.addmenu-form select {
+  color: #bdbdbd;
+}
+
+.addmenu-form input:focus,
+.addmenu-form select:focus {
+  border-color: #e6c870;
+  outline: none;
+}
+
+/* Submit button */
+.addmenu-form button {
+  padding: 10px 20px;
+  background-color: #caa24d;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 0 0 auto; /* button keeps its width */
+  transition: background-color 0.3s ease;
+}
+
+.addmenu-form button:hover {
+  background-color: #b5922f;
+}
+
+/* Responsive: stack on smaller screens */
+@media (max-width: 768px) {
+  .addmenu-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .addmenu-form h3 {
+    margin-bottom: 15px;
+  }
+}

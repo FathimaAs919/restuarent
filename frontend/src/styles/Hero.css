@@ -1,0 +1,35 @@
+.hero-text {
+  position: absolute;     /* position relative to .hero */
+  top: 50%;              /* center vertically */
+  left: 50%;             /* center horizontally */
+  transform: translate(-50%, -50%);
+  color: white;          /* white text */
+  text-align: center;
+  z-index: 2;            /* above the image */
+  width: 90%;   
+         /* responsive width */
+  pointer-events: none;  /* optional: so clicks pass through */
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  letter-spacing: 3px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+  letter-spacing: 1px;
+  line-height: 1.4;
+}
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 450px; /* Reduced from 350px */
+  padding-top: 64px;   /* navbar height */
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}

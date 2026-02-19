@@ -1,0 +1,63 @@
+/* Container with black background */
+.menu-items {
+  width: 100%;
+  padding: 40px 80px;
+  background: #000000; /* black container */
+  border-radius: 12px; /* optional rounded edges */
+  box-sizing: border-box;
+}
+
+/* Section heading */
+.menu-title {
+  font-size: 26px;
+  margin-bottom: 30px;
+  font-weight: 600;
+  color: #caa24d; /* gold heading */
+}
+
+/* Grid layout for items */
+.menu-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Each menu item */
+.menu-item {
+  background: #111111; /* slightly lighter black for contrast */
+  border-radius: 10px;
+  padding: 20px;
+  color: #ffffff; /* all text inside items white */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Header with name and price */
+.menu-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-item h3 {
+  font-size: 18px;
+  margin: 0;
+  color: #ffffff; /* white item name */
+}
+
+.price {
+  font-weight: 700;
+  color: #ffffff; /* white price */
+}
+
+/* Description text */
+.description {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ffffff; /* white description */
+}
+
+/* No items text */
+.no-items {
+  color: #999; /* gray text for empty message */
+  font-size: 15px;
+}

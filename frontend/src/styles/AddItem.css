@@ -1,0 +1,102 @@
+/* Full width black background section */
+.additem-section {
+  width: 100vw;
+  background-color: #0b0b0b; /* black background */
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Form styles */
+.additem-form {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px 25px;
+  border: 1px solid #caa24d;
+  border-radius: 8px;
+  background-color: transparent;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.additem-form h3 {
+  color: white;
+  width: 100%;
+  text-align: center;
+  font-size: 24px;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+/* Inputs and select */
+.additem-form input,
+.additem-form select {
+  padding: 10px 12px;
+  border: 1px solid #caa24d;
+  border-radius: 5px;
+  background-color: transparent;
+  color: black; /* <-- make selected text black */
+  font-size: 16px;
+  flex: 1 1 150px;
+}
+
+/* Placeholder text */
+.additem-form input::placeholder {
+  color: #bdbdbd;
+}
+
+/* Focus state */
+.additem-form input:focus,
+.additem-form select:focus {
+  border-color: #e6c870;
+  outline: none;
+}
+
+/* Submit button */
+.additem-form button {
+  padding: 10px 20px;
+  background-color: #caa24d;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 0 0 auto;
+  transition: background-color 0.3s ease;
+}
+
+.additem-form button:hover {
+  background-color: #b5922f;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .additem-form {
+    flex-direction: column;
+  }
+}
+
+.additem-form select {
+  background-color: #fff; /* white box for select input */
+  color: black;           /* selected text visible */
+  border: 1px solid #caa24d;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font-size: 16px;
+}
+
+/* Dropdown option text */
+.additem-form select option {
+  color: black;          /* options visible */
+  background-color: #fff; 
+}
+
+.additem-form input,
+.additem-form select {
+  background-color: black; /* dark input background */
+  color: white;              /* typed text is black and visible */
+}
